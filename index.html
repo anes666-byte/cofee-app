@@ -1,0 +1,44 @@
+
+<!DOCTYPE html>
+<html lang="bs">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kafići u blizini</title>
+<link rel="stylesheet" href="style.css">
+<link rel="manifest" href="manifest.json">
+<link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css"/>
+</head>
+<body>
+<header>
+    <h1>Kafići u blizini</h1>
+    <select id="language">
+        <option value="bs">Bosanski</option>
+        <option value="sl">Slovenski</option>
+        <option value="en">English</option>
+    </select>
+</header>
+
+<main>
+    <div id="map"></div>
+    <div id="controls">
+        <button id="getLocationBtn">Pronađi kafiće</button>
+        <label>
+            Minimalna ocjena:
+            <select id="ratingFilter">
+                <option value="0">0</option>
+                <option value="3">3+</option>
+                <option value="4">4+</option>
+                <option value="4.5">4.5+</option>
+            </select>
+        </label>
+    </div>
+    <ul id="cafesList"></ul>
+</main>
+
+<script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
+
+

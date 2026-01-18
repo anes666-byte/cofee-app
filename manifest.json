@@ -1,0 +1,8 @@
+{
+  "name": "Coffee Near Me",
+  "short_name": "Coffee",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#0f0f0f",
+  "theme_color": "#c89b6d"
+}
